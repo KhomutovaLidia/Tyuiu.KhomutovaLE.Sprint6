@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task0.V26.Lib/Tyuiu.KhomutovaLE.Sprint6.Task0.V26.Lib.csproj" />
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task0.V26.Test/Tyuiu.KhomutovaLE.Sprint6.Task0.V26.Test.csproj" />
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task0.V26/Tyuiu.KhomutovaLE.Sprint6.Task0.V26.csproj" />
+  </Folder>
+  <Folder Name="/Task1/" />
+  <Folder Name="/Task2/" />
+  <Folder Name="/Task3/" />
+  <Folder Name="/Task4/" />
+  <Folder Name="/Task5/" />
+  <Folder Name="/Task6/" />
+  <Folder Name="/Task7/" />
+</Solution>

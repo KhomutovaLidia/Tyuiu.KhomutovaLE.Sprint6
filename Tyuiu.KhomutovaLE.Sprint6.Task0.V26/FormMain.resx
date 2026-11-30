@@ -1,0 +1,415 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBoxTask_KLE.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAAHQAAAAyCAYAAACNm/9WAAAABGdBTUEAALGPC/xhBQAAAzZJREFUeF7t
+        motxwjAQRNMJpVAKpVAKpVAKpZBZRus5NrIsnWVio3szmhhFcuzb+0giPz9BMBr3+/15vV5f7XK5PB+P
+        x1PHBAcCQvL6dru9RH0fERyGFI1TVOLn6XQKQY8MUq69Pp/PIei3gHRrBQ4ODOonmvYHBwRRyciMVe7B
+        gYA2MiNKD05a1U5tq20LHCcWXF8AhOShhd0iBTsCorRGcqrRIege8YjjmRMkw2FhgzRnr1sjqoRHHM+c
+        4dEVKw2Ivp4LEo84njnDY4215TGeRxzPnMDAr8S03wPStW3JUd760Ep/LwRdCYxuz2V7GtIjjmfO8EBE
+        1MtktMlwvU9/POJ45gwP0x4EhAHttY5dQ4s4GGMPFpZS80fo8QB8Me0/Ii2C7g54VK8HZ9Ro/9GAPbZa
+        QW8KN+Xav4aeDhI0gm8ieht/y/3hEPCbeD360mW9Ujpdgci8JyOOn0v3JFs4yhDAuMbAasCiUUurMW4D
+        uD2gs0Comi1C6d5BARpXow0iL/27In6fizbbR0FF4EX0eQBERt9Sq80CX41GBK7VoBmKEQySkIvjlBqH
+        Csq8eTXELKU8Rt6SUHAUjzDcx2l/UEFOnLl0SjhH+4Hexy62auonyAlam3LRMs/O+31Ty6OC5oyp6BwL
+        Fz74Ha4Z6fi8RtCgAZ4lcjFSUT9BVlDWY9wLwuBeuK4VE0QN7chS/SRLaXkNuVXuWvCsdKy9n0bpmUAT
+        EI8vV0qlCiNa+3ugq+614H20lu81A7Dc1GjwBwrISGN61HE5togi0vukiPWcnz9Ro9WJakmO7H9/piHW
+        Pf19id6GB6y72t8Tpl3t74kn0jDHM68bdATtX8MnTnrw3EsGY83F+9nrWkdoFQbj/l1Q0FOALRzEguek
+        KKVnhjElW70M3FJmWoXh32udtwk9RMAL9LhPLaWVru33loAWYTCW41rmDY0aqHalCyercTQ4iG3JCd76
+        5lbvNhuEoBUYA0/QcLYvhx4l1hq6VhhmJrZUo6fareODmSibixbA7VsSYxrTsguoFVTxzhsOuzXjTx1D
+        KDbGcCHFax07h0cYzIkI3SkeQYMdAyG1bgdBEARBEAQf4Bd5UQrQWPMVVwAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="pictureBoxTask_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>501, 26</value>
+  </data>
+  <data name="pictureBoxTask_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>120, 64</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="pictureBoxTask_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;pictureBoxTask_KLE.Name" xml:space="preserve">
+    <value>pictureBoxTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;pictureBoxTask_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.PictureBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;pictureBoxTask_KLE.Parent" xml:space="preserve">
+    <value>groupBoxCheckTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;pictureBoxTask_KLE.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="textBoxTask_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 26</value>
+  </data>
+  <data name="textBoxTask_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>455, 20</value>
+  </data>
+  <data name="textBoxTask_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="textBoxTask_KLE.Text" xml:space="preserve">
+    <value>Вычислить выражение по формуле</value>
+  </data>
+  <data name="&gt;&gt;textBoxTask_KLE.Name" xml:space="preserve">
+    <value>textBoxTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxTask_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBoxTask_KLE.Parent" xml:space="preserve">
+    <value>groupBoxCheckTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxTask_KLE.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="groupBoxCheckTask_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 17</value>
+  </data>
+  <data name="groupBoxCheckTask_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>637, 229</value>
+  </data>
+  <data name="groupBoxCheckTask_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="groupBoxCheckTask_KLE.Text" xml:space="preserve">
+    <value>Условие</value>
+  </data>
+  <data name="&gt;&gt;groupBoxCheckTask_KLE.Name" xml:space="preserve">
+    <value>groupBoxCheckTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;groupBoxCheckTask_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBoxCheckTask_KLE.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupBoxCheckTask_KLE.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="textBox1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 70</value>
+  </data>
+  <data name="textBox1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>241, 27</value>
+  </data>
+  <data name="textBox1.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;textBox1.Name" xml:space="preserve">
+    <value>textBox1</value>
+  </data>
+  <data name="&gt;&gt;textBox1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBox1.Parent" xml:space="preserve">
+    <value>groupBoxReadNumber_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBox1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="textBoxCheckTask_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 44</value>
+  </data>
+  <data name="textBoxCheckTask_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>241, 20</value>
+  </data>
+  <data name="textBoxCheckTask_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="textBoxCheckTask_KLE.Text" xml:space="preserve">
+    <value>Введите значение переменной Х</value>
+  </data>
+  <data name="&gt;&gt;textBoxCheckTask_KLE.Name" xml:space="preserve">
+    <value>textBoxCheckTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxCheckTask_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBoxCheckTask_KLE.Parent" xml:space="preserve">
+    <value>groupBoxReadNumber_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxCheckTask_KLE.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="groupBoxReadNumber_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 252</value>
+  </data>
+  <data name="groupBoxReadNumber_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>390, 123</value>
+  </data>
+  <data name="groupBoxReadNumber_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="groupBoxReadNumber_KLE.Text" xml:space="preserve">
+    <value>Ввод данных</value>
+  </data>
+  <data name="&gt;&gt;groupBoxReadNumber_KLE.Name" xml:space="preserve">
+    <value>groupBoxReadNumber_KLE</value>
+  </data>
+  <data name="&gt;&gt;groupBoxReadNumber_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBoxReadNumber_KLE.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupBoxReadNumber_KLE.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="textBoxViewResult_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 70</value>
+  </data>
+  <data name="textBoxViewResult_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 27</value>
+  </data>
+  <data name="textBoxViewResult_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;textBoxViewResult_KLE.Name" xml:space="preserve">
+    <value>textBoxViewResult_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxViewResult_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBoxViewResult_KLE.Parent" xml:space="preserve">
+    <value>groupBoxPrintResult_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxViewResult_KLE.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="textBoxReadTask_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>38, 44</value>
+  </data>
+  <data name="textBoxReadTask_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>100, 20</value>
+  </data>
+  <data name="textBoxReadTask_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="textBoxReadTask_KLE.Text" xml:space="preserve">
+    <value>Результат:</value>
+  </data>
+  <data name="&gt;&gt;textBoxReadTask_KLE.Name" xml:space="preserve">
+    <value>textBoxReadTask_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxReadTask_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;textBoxReadTask_KLE.Parent" xml:space="preserve">
+    <value>groupBoxPrintResult_KLE</value>
+  </data>
+  <data name="&gt;&gt;textBoxReadTask_KLE.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="groupBoxPrintResult_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>419, 252</value>
+  </data>
+  <data name="groupBoxPrintResult_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>238, 123</value>
+  </data>
+  <data name="groupBoxPrintResult_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="groupBoxPrintResult_KLE.Text" xml:space="preserve">
+    <value>Вывод данных</value>
+  </data>
+  <data name="&gt;&gt;groupBoxPrintResult_KLE.Name" xml:space="preserve">
+    <value>groupBoxPrintResult_KLE</value>
+  </data>
+  <data name="&gt;&gt;groupBoxPrintResult_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.GroupBox, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;groupBoxPrintResult_KLE.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;groupBoxPrintResult_KLE.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="buttonHelpClick_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>419, 383</value>
+  </data>
+  <data name="buttonHelpClick_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>44, 38</value>
+  </data>
+  <data name="buttonHelpClick_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="buttonHelpClick_KLE.Text" xml:space="preserve">
+    <value>?</value>
+  </data>
+  <data name="&gt;&gt;buttonHelpClick_KLE.Name" xml:space="preserve">
+    <value>buttonHelpClick_KLE</value>
+  </data>
+  <data name="&gt;&gt;buttonHelpClick_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonHelpClick_KLE.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;buttonHelpClick_KLE.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="buttonGetRes_KLE.Location" type="System.Drawing.Point, System.Drawing">
+    <value>469, 383</value>
+  </data>
+  <data name="buttonGetRes_KLE.Size" type="System.Drawing.Size, System.Drawing">
+    <value>188, 38</value>
+  </data>
+  <data name="buttonGetRes_KLE.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="buttonGetRes_KLE.Text" xml:space="preserve">
+    <value>Вычислить</value>
+  </data>
+  <data name="&gt;&gt;buttonGetRes_KLE.Name" xml:space="preserve">
+    <value>buttonGetRes_KLE</value>
+  </data>
+  <data name="&gt;&gt;buttonGetRes_KLE.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;buttonGetRes_KLE.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;buttonGetRes_KLE.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>683, 431</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Спринт 6 | Таск 0 | Вариант 26 | Хомутова Л. Е.</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>FormMain</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>
