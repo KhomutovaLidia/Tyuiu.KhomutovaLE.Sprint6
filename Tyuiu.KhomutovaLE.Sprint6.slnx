@@ -4,7 +4,11 @@
     <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task0.V26.Test/Tyuiu.KhomutovaLE.Sprint6.Task0.V26.Test.csproj" />
     <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task0.V26/Tyuiu.KhomutovaLE.Sprint6.Task0.V26.csproj" />
   </Folder>
-  <Folder Name="/Task1/" />
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task1.V27.Lib/Tyuiu.KhomutovaLE.Sprint6.Task1.V27.Lib.csproj" />
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task1.V27.Test/Tyuiu.KhomutovaLE.Sprint6.Task1.V27.Test.csproj" />
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task1.V27/Tyuiu.KhomutovaLE.Sprint6.Task1.V27.csproj" />
+  </Folder>
   <Folder Name="/Task2/" />
   <Folder Name="/Task3/" />
   <Folder Name="/Task4/" />
