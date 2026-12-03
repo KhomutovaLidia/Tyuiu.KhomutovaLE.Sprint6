@@ -9,8 +9,14 @@ namespace Tyuiu.KhomutovaLE.Sprint6.Task4.V8.Lib
             double[] res = new double[stopValue - startValue + 1];
             for (int i = startValue; i <= stopValue; i++)
             {
-
-                res[i - startValue] = Math.Round(Math.Sin(i) + ((Math.Cos(i) + 1) / 2 - i) + 2.0 * i, 2);
+                if (2 - i == 0)
+                {
+                    res[i - startValue] = 0;
+                }
+                else
+                {
+                    res[i - startValue] = Math.Round(Math.Sin(i) + (Math.Cos(i) + 1.0) / (2.0 - i) + 2.0 * i, 2);
+                }
             }
             return res;
         }
