@@ -32,6 +32,7 @@
   <Folder Name="/Task6/">
     <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task6.V1.Lib/Tyuiu.KhomutovaLE.Sprint6.Task6.V1.Lib.csproj" Id="8aedae6a-c4ee-4657-abe2-ac1b4cd647f3" />
     <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task6.V1.Test/Tyuiu.KhomutovaLE.Sprint6.Task6.V1.Test.csproj" Id="015965b5-6588-4ed8-85dd-90f4c9ff83bf" />
+    <Project Path="Tyuiu.KhomutovaLE.Sprint6.Task6.V1/Tyuiu.KhomutovaLE.Sprint6.Task6.V1.csproj" Id="5ee2e47b-3ce3-4370-9110-3f97dba0b4ed" />
   </Folder>
   <Folder Name="/Task7/" />
 </Solution>
