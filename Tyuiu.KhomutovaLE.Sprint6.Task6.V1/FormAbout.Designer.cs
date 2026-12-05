@@ -33,6 +33,7 @@
             pictureBox1 = new PictureBox();
             contextMenuStrip1 = new ContextMenuStrip(components);
             textBox1 = new TextBox();
+            button1 = new Button();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
@@ -55,19 +56,30 @@
             // textBox1
             // 
             textBox1.BorderStyle = BorderStyle.None;
-            textBox1.Font = new Font("Segoe UI", 16.2F, FontStyle.Regular, GraphicsUnit.Point, 204);
+            textBox1.Font = new Font("Segoe UI", 13.8F, FontStyle.Regular, GraphicsUnit.Point, 204);
             textBox1.Location = new Point(352, 12);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
             textBox1.ReadOnly = true;
-            textBox1.Size = new Size(435, 426);
+            textBox1.Size = new Size(435, 326);
             textBox1.TabIndex = 2;
             textBox1.Text = resources.GetString("textBox1.Text");
+            // 
+            // button1
+            // 
+            button1.Location = new Point(516, 382);
+            button1.Name = "button1";
+            button1.Size = new Size(258, 53);
+            button1.TabIndex = 3;
+            button1.Text = "Ok";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // FormAbout
             // 
             AutoScaleMode = AutoScaleMode.None;
             ClientSize = new Size(800, 450);
+            Controls.Add(button1);
             Controls.Add(textBox1);
             Controls.Add(pictureBox1);
             MaximizeBox = false;
@@ -84,5 +96,6 @@
         private PictureBox pictureBox1;
         private ContextMenuStrip contextMenuStrip1;
         private TextBox textBox1;
+        private Button button1;
     }
 }
