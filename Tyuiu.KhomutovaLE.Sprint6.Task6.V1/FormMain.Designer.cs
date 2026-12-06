@@ -69,11 +69,11 @@
             // 
             buttonGetInfo_KLE.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             buttonGetInfo_KLE.Cursor = Cursors.Hand;
-            buttonGetInfo_KLE.Location = new Point(1052, 18);
+            buttonGetInfo_KLE.Image = (Image)resources.GetObject("buttonGetInfo_KLE.Image");
+            buttonGetInfo_KLE.Location = new Point(1010, 12);
             buttonGetInfo_KLE.Name = "buttonGetInfo_KLE";
-            buttonGetInfo_KLE.Size = new Size(95, 87);
+            buttonGetInfo_KLE.Size = new Size(137, 107);
             buttonGetInfo_KLE.TabIndex = 2;
-            buttonGetInfo_KLE.Text = "Справка";
             toolTip1.SetToolTip(buttonGetInfo_KLE, "Сведения\r\nИнформация о разработчике");
             buttonGetInfo_KLE.UseVisualStyleBackColor = true;
             buttonGetInfo_KLE.Click += buttonGetInfo_KLE_Click;
@@ -81,11 +81,12 @@
             // buttonGetRes_KLE
             // 
             buttonGetRes_KLE.Cursor = Cursors.Hand;
-            buttonGetRes_KLE.Location = new Point(122, 18);
+            buttonGetRes_KLE.Enabled = false;
+            buttonGetRes_KLE.Image = (Image)resources.GetObject("buttonGetRes_KLE.Image");
+            buttonGetRes_KLE.Location = new Point(181, 12);
             buttonGetRes_KLE.Name = "buttonGetRes_KLE";
-            buttonGetRes_KLE.Size = new Size(103, 87);
+            buttonGetRes_KLE.Size = new Size(150, 107);
             buttonGetRes_KLE.TabIndex = 1;
-            buttonGetRes_KLE.Text = "Выполнить";
             toolTip1.SetToolTip(buttonGetRes_KLE, "Выполнить\r\nОбработка данных и выполнение условия");
             buttonGetRes_KLE.UseVisualStyleBackColor = true;
             buttonGetRes_KLE.Click += buttonGetRes_KLE_Click;
@@ -93,11 +94,11 @@
             // buttonOpenFile_KLE
             // 
             buttonOpenFile_KLE.Cursor = Cursors.Hand;
-            buttonOpenFile_KLE.Location = new Point(12, 18);
+            buttonOpenFile_KLE.Image = (Image)resources.GetObject("buttonOpenFile_KLE.Image");
+            buttonOpenFile_KLE.Location = new Point(12, 12);
             buttonOpenFile_KLE.Name = "buttonOpenFile_KLE";
-            buttonOpenFile_KLE.Size = new Size(104, 87);
+            buttonOpenFile_KLE.Size = new Size(163, 107);
             buttonOpenFile_KLE.TabIndex = 0;
-            buttonOpenFile_KLE.Text = "Открыть файл";
             toolTip1.SetToolTip(buttonOpenFile_KLE, "Открыть файл\r\nВыберите нужный файл для обработки\r\n\r\n");
             buttonOpenFile_KLE.UseVisualStyleBackColor = true;
             buttonOpenFile_KLE.Click += buttonOpenFile_KLE_Click;
