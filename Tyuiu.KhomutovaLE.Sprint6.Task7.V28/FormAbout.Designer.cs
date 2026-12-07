@@ -74,6 +74,7 @@
             Controls.Add(buttonPressExit_KLE);
             Controls.Add(pictureBoxVievAut_KLE);
             Controls.Add(textBoxViewInfo_KLE);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             MinimizeBox = false;
             Name = "FormAbout";

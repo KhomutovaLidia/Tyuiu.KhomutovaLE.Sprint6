@@ -271,6 +271,7 @@
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Спринт 6 | Таск 7 | Вариант 28 | Хомутова Л. Е.";
+            WindowState = FormWindowState.Maximized;
             panel1.ResumeLayout(false);
             panel2.ResumeLayout(false);
             groupBoxViewTask_KLE.ResumeLayout(false);
